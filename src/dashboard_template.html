@@ -1,0 +1,107 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Transmission Lab — Refinancing-Wall Tracker</title>
+<style>
+:root{--bg:#0b1220;--card:#121c30;--ink:#e8eef8;--mut:#93a4bf;--acc:#f0b429;--line:#24314d}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+.wrap{max-width:1180px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:clamp(26px,4vw,42px);margin:8px 0 4px}.sub{color:var(--mut);max-width:760px;line-height:1.5}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:20px 0}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.kpi b{font-size:26px;color:var(--acc);display:block}.kpi span{color:var(--mut);font-size:13px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+input,select,button{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:15px}
+button{cursor:pointer}button.on{background:var(--acc);color:#111;border-color:var(--acc);font-weight:700}
+table{width:100%;border-collapse:collapse;background:var(--card)}
+th,td{padding:10px;text-align:right;border-bottom:1px solid var(--line);font-size:14px;white-space:nowrap}
+th{cursor:pointer;color:var(--mut);user-select:none}td:first-child,th:first-child,td:nth-child(2),th:nth-child(2){text-align:left}
+tr.row{cursor:pointer}tr.row:hover{background:#182642}
+.scroll{overflow-x:auto;border-radius:14px;border:1px solid var(--line)}
+#detail{background:var(--card);border:1px solid var(--acc);border-radius:14px;padding:18px;margin:16px 0;display:none;line-height:1.55}
+#detail table{background:transparent}.mut{color:var(--mut)}
+.bar{display:flex;align-items:flex-end;gap:10px;height:200px;margin:14px 0}
+.col{flex:1;text-align:center}.col i{display:block;background:linear-gradient(180deg,#f0b429,#b97e10);border-radius:8px 8px 0 0;margin:6px auto 0;width:72%}
+.col span{font-size:12px;color:var(--mut);display:block;margin-top:6px}
+footer{color:var(--mut);line-height:1.6;margin-top:28px;font-size:14px}
+@media(max-width:640px){th,td{padding:8px 6px;font-size:13px}}
+</style></head><body><div class="wrap">
+<p class="mut" style="letter-spacing:.14em;text-transform:uppercase;font-size:12px">Transmission Lab · one niche: how rates actually travel</p>
+<h1>The Refinancing Wall</h1>
+<p class="sub">When the central bank hikes, corporate interest bills don't move — until debt matures.
+This tracker measures that lag: maturity schedules for large US firms, pulled from SEC EDGAR
+10-K filings, every value sourced to its accession number. Missing is shown missing, never estimated.</p>
+<div class="kpis" id="kpis"></div>
+<h2>Aggregate wall — known maturities by bucket</h2><div class="bar" id="chart"></div>
+<div class="controls">
+<input id="q" type="search" placeholder="Search ticker or firm…" aria-label="Search">
+<select id="sector" aria-label="Sector"></select>
+<span class="mut" style="align-self:center">Shock scenario:</span>
+<button data-bps="100">+100bps</button><button data-bps="200" class="on">+200bps</button><button data-bps="300">+300bps</button>
+<button id="expCsv">Export CSV</button><button id="expJson">Export JSON</button>
+</div>
+<div id="detail"></div>
+<div class="scroll"><table id="tbl"><thead><tr>
+<th data-k="ticker">Ticker</th><th data-k="name">Firm</th><th data-k="sector">Sector</th>
+<th data-k="total_known_usd">Known debt $bn</th><th data-k="near_term_year1_2_usd">Due Y1–2 $bn</th>
+<th data-k="near_term_share">Near-term %</th><th data-k="shield_score_pct_not_repricing_2y">Shield score</th>
+<th data-k="operating_income_interest_coverage_x">Coverage ×</th><th data-k="shock">Extra interest $m</th>
+<th data-k="buckets_reported">Buckets</th></tr></thead><tbody></tbody></table></div>
+<p class="mut" id="count"></p>
+<footer><h2>Methodology &amp; limits</h2>
+<p>Source: SEC EDGAR XBRL companyfacts, latest 10-K value per tag
+(<code>LongTermDebtMaturitiesRepaymentsOfPrincipal…</code>). Buckets are as reported at each firm's
+fiscal year-end — year-ends differ, so the aggregate is a cross-section, not a single-date snapshot.
+Shield score = % of known maturities not repricing within two years. Coverage = operating income ÷
+interest expense (latest 10-K). Shock = sensitivity if Year 1–2 maturities refinanced at +100/200/300bps:
+no repayment, hedging, fees or mix change — not a forecast. Click any firm for full provenance.
+Built by Gunraj Singh Anand. Users: 0 claimed. Revenue: $0. Research, not investment advice.</p>
+<p id="gen" class="mut"></p></footer></div>
+<script>
+const D=__DATA__;let bps=200,sortK="total_known_usd",dir=-1;
+const bn=v=>v==null?"—":(v/1e9).toFixed(1), pct=v=>v==null?"—":(100*v).toFixed(1)+"%";
+const shock=r=>r.scenarios["plus_"+bps+"bps"].extra_annual_interest_on_year1_2_usd;
+const agg=D.aggregate_maturities_usd,labels={year_1:"Year 1",year_2:"Year 2",year_3:"Year 3",year_4:"Year 4",year_5:"Year 5",after_year_5:"After Y5"};
+const max=Math.max(...Object.values(agg));
+document.getElementById("chart").innerHTML=Object.keys(labels).map(k=>
+`<div class="col"><b>$${bn(agg[k])}bn</b><i style="height:${Math.max(4,140*agg[k]/max)}px"></i><span>${labels[k]}<br>${D.firms_reporting_per_bucket[k]} firms</span></div>`).join("");
+const near2=agg.year_1+agg.year_2;
+document.getElementById("kpis").innerHTML=[
+["$"+(D.aggregate_total_known_usd/1e12).toFixed(2)+"tn","known maturities tracked"],
+[D.universe_size+" firms",D.firms_with_4plus_buckets+" with 4+ of 6 buckets reported"],
+["$"+bn(near2)+"bn","due in Years 1–2 (repricing soon)"],
+["$"+(near2*0.02/1e9).toFixed(1)+"bn/yr","extra interest if refinanced +200bps"]]
+.map(x=>`<div class="kpi"><b>${x[0]}</b><span>${x[1]}</span></div>`).join("");
+const sectors=[...new Set(D.companies.map(r=>r.sector))].sort();
+document.getElementById("sector").innerHTML='<option value="">All sectors</option>'+sectors.map(s=>`<option>${s}</option>`).join("");
+function rows(){let q=document.getElementById("q").value.toLowerCase(),s=document.getElementById("sector").value;
+let r=D.companies.filter(x=>(!s||x.sector===s)&&(!q||x.ticker.toLowerCase().includes(q)||x.name.toLowerCase().includes(q)));
+r.sort((a,b)=>{let x=sortK==="shock"?shock(a):a[sortK],y=sortK==="shock"?shock(b):b[sortK];
+if(x==null)return 1;if(y==null)return -1;return (x>y?1:x<y?-1:0)*dir});return r}
+function render(){let r=rows();
+document.querySelector("#tbl tbody").innerHTML=r.map(x=>`<tr class="row" data-t="${x.ticker}">
+<td><b>${x.ticker}</b></td><td>${x.name}</td><td>${x.sector}</td><td>${bn(x.total_known_usd)}</td>
+<td>${bn(x.near_term_year1_2_usd)}</td><td>${pct(x.near_term_share)}</td>
+<td>${x.shield_score_pct_not_repricing_2y??"—"}</td><td>${x.operating_income_interest_coverage_x??"—"}</td>
+<td>${shock(x)==null?"—":(shock(x)/1e6).toFixed(0)}</td><td>${x.buckets_reported}/6</td></tr>`).join("");
+document.getElementById("count").textContent=r.length+" firms shown · click a row for provenance";
+document.querySelectorAll("tr.row").forEach(tr=>tr.onclick=()=>detail(tr.dataset.t))}
+function detail(t){let r=D.companies.find(x=>x.ticker===t),d=document.getElementById("detail");
+let src=Object.entries(r.sources).map(([k,s])=>`<tr><td>${k}</td><td>${s.tag}</td><td>${s.form}</td><td>${s.period_end}</td><td>${s.filed||"—"}</td><td>${s.accession||"—"}</td></tr>`).join("");
+let sc=[100,200,300].map(b=>{let s=r.scenarios["plus_"+b+"bps"];return `<tr><td>+${b}bps</td><td>$${s.extra_annual_interest_on_year1_2_usd==null?"—":(s.extra_annual_interest_on_year1_2_usd/1e6).toFixed(0)}m/yr</td><td>${s.extra_as_pct_operating_income??"—"}% of operating income</td><td>coverage → ${s.post_shock_coverage_x??"—"}×</td></tr>`}).join("");
+d.innerHTML=`<h2>${r.ticker} — ${r.name}</h2><p class="mut">${r.sector} · CIK ${r.cik} · shield score ${r.shield_score_pct_not_repricing_2y??"—"} · weighted maturity ${r.weighted_maturity_years_assuming_after5_eq_8??"—"}y (after-Y5 assumed 8y) · coverage ${r.operating_income_interest_coverage_x??"—"}×</p>
+<p>Maturities $bn: ${Object.keys(labels).map(k=>labels[k]+" "+bn(r.maturities_usd[k])).join(" · ")}</p>
+<h3>Shock sensitivities (Year 1–2 refinancing)</h3><div class="scroll"><table>${sc}</table></div>
+<h3>Provenance — every value</h3><div class="scroll"><table><tr><th>Field</th><th>XBRL tag</th><th>Form</th><th>Period end</th><th>Filed</th><th>Accession</th></tr>${src}</table></div>`;
+d.style.display="block";d.scrollIntoView({behavior:"smooth"})}
+document.getElementById("q").oninput=render;document.getElementById("sector").onchange=render;
+document.querySelectorAll("[data-bps]").forEach(b=>b.onclick=()=>{bps=+b.dataset.bps;
+document.querySelectorAll("[data-bps]").forEach(x=>x.classList.toggle("on",x===b));render()});
+document.querySelectorAll("th[data-k]").forEach(th=>th.onclick=()=>{let k=th.dataset.k;
+dir=sortK===k?-dir:-1;sortK=k;render()});
+function dl(name,text,type){let a=document.createElement("a");a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;a.click()}
+document.getElementById("expJson").onclick=()=>dl("transmission-lab.json",JSON.stringify(D,null,1),"application/json");
+document.getElementById("expCsv").onclick=()=>{let r=rows(),h="ticker,name,sector,total_known_usd,due_year1_2_usd,near_term_share,shield_score,coverage_x,shock_extra_usd,buckets_reported";
+dl("transmission-lab.csv",h+"\n"+r.map(x=>[x.ticker,JSON.stringify(x.name),x.sector,x.total_known_usd,x.near_term_year1_2_usd,x.near_term_share,x.shield_score_pct_not_repricing_2y,x.operating_income_interest_coverage_x,shock(x),x.buckets_reported].join(",")).join("\n"),"text/csv")};
+document.getElementById("gen").textContent="Generated "+D.generated+" · "+D.source;
+render();
+</script></body></html>

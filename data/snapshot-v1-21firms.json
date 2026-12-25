@@ -1,0 +1,1209 @@
+{
+  "generated": "2026-12-24",
+  "source": "SEC EDGAR XBRL company-concept API",
+  "companies": [
+    {
+      "ticker": "ORCL",
+      "name": "Oracle",
+      "cik": 1341439,
+      "maturities_usd": {
+        "year_1": 7210000000,
+        "year_2": 10145000000,
+        "year_3": 5500000000,
+        "year_4": 7250000000,
+        "year_5": 9750000000,
+        "after_year_5": 90250000000
+      },
+      "sources": {
+        "year_1": {
+          "form": "10-K",
+          "period_end": "2026-05-31",
+          "filed": "2026-06-22",
+          "accession": "0001193125-26-277521"
+        },
+        "year_2": {
+          "form": "10-K",
+          "period_end": "2026-05-31",
+          "filed": "2026-06-22",
+          "accession": "0001193125-26-277521"
+        },
+        "year_3": {
+          "form": "10-K",
+          "period_end": "2026-05-31",
+          "filed": "2026-06-22",
+          "accession": "0001193125-26-277521"
+        },
+        "year_4": {
+          "form": "10-K",
+          "period_end": "2026-05-31",
+          "filed": "2026-06-22",
+          "accession": "0001193125-26-277521"
+        },
+        "year_5": {
+          "form": "10-K",
+          "period_end": "2026-05-31",
+          "filed": "2026-06-22",
+          "accession": "0001193125-26-277521"
+        },
+        "after_year_5": {
+          "form": "10-K",
+          "period_end": "2026-05-31",
+          "filed": "2026-06-22",
+          "accession": "0001193125-26-277521"
+        }
+      },
+      "total_known_usd": 130105000000,
+      "buckets_reported": 6,
+      "shock_scenario": {
+        "shock_bps": 200.0,
+        "extra_annual_interest_on_year1_2_usd": 347100000,
+        "label": "Sensitivity scenario, not a forecast. Assumes full refinancing at +shock, no repayment/hedging."
+      }
+    },
+    {
+      "ticker": "IBM",
+      "name": "IBM",
+      "cik": 51143,
+      "maturities_usd": {
+        "year_1": 6425000000,
+        "year_2": 6753000000,
+        "year_3": 5172000000,
+        "year_4": 5095000000,
+        "year_5": 4492000000,
+        "after_year_5": 34348000000
+      },
+      "sources": {
+        "year_1": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-24",
+          "accession": "0000051143-26-000010"
+        },
+        "year_2": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-24",
+          "accession": "0000051143-26-000010"
+        },
+        "year_3": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-24",
+          "accession": "0000051143-26-000010"
+        },
+        "year_4": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-24",
+          "accession": "0000051143-26-000010"
+        },
+        "year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-24",
+          "accession": "0000051143-26-000010"
+        },
+        "after_year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-24",
+          "accession": "0000051143-26-000010"
+        }
+      },
+      "total_known_usd": 62285000000,
+      "buckets_reported": 6,
+      "shock_scenario": {
+        "shock_bps": 200.0,
+        "extra_annual_interest_on_year1_2_usd": 263560000,
+        "label": "Sensitivity scenario, not a forecast. Assumes full refinancing at +shock, no repayment/hedging."
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "cik": 1018724,
+      "maturities_usd": {
+        "year_1": 2752000000,
+        "year_2": 8832000000,
+        "year_3": 4752000000,
+        "year_4": 3000000000,
+        "year_5": 4500000000,
+        "after_year_5": 45000000000
+      },
+      "sources": {
+        "year_1": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-06",
+          "accession": "0001018724-26-000004"
+        },
+        "year_2": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-06",
+          "accession": "0001018724-26-000004"
+        },
+        "year_3": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-06",
+          "accession": "0001018724-26-000004"
+        },
+        "year_4": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-06",
+          "accession": "0001018724-26-000004"
+        },
+        "year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-06",
+          "accession": "0001018724-26-000004"
+        },
+        "after_year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-06",
+          "accession": "0001018724-26-000004"
+        }
+      },
+      "total_known_usd": 68836000000,
+      "buckets_reported": 6,
+      "shock_scenario": {
+        "shock_bps": 200.0,
+        "extra_annual_interest_on_year1_2_usd": 231680000,
+        "label": "Sensitivity scenario, not a forecast. Assumes full refinancing at +shock, no repayment/hedging."
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "cik": 1652044,
+      "maturities_usd": {
+        "year_1": 2000000000,
+        "year_2": 1000000000,
+        "year_3": 2676000000,
+        "year_4": 1764000000,
+        "year_5": 5500000000,
+        "after_year_5": 36145000000
+      },
+      "sources": {
+        "year_1": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-05",
+          "accession": "0001652044-26-000018"
+        },
+        "year_2": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-05",
+          "accession": "0001652044-26-000018"
+        },
+        "year_3": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-05",
+          "accession": "0001652044-26-000018"
+        },
+        "year_4": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-05",
+          "accession": "0001652044-26-000018"
+        },
+        "year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-05",
+          "accession": "0001652044-26-000018"
+        },
+        "after_year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-05",
+          "accession": "0001652044-26-000018"
+        }
+      },
+      "total_known_usd": 49085000000,
+      "buckets_reported": 6,
+      "shock_scenario": {
+        "shock_bps": 200.0,
+        "extra_annual_interest_on_year1_2_usd": 60000000,
+        "label": "Sensitivity scenario, not a forecast. Assumes full refinancing at +shock, no repayment/hedging."
+      }
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms",
+      "cik": 1326801,
+      "maturities_usd": {
+        "year_1": 0,
+        "year_2": 2750000000,
+        "year_3": 1500000000,
+        "year_4": 1000000000,
+        "year_5": 5000000000,
+        "after_year_5": 48750000000
+      },
+      "sources": {
+        "year_1": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-01-29",
+          "accession": "0001628280-26-003942"
+        },
+        "year_2": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-01-29",
+          "accession": "0001628280-26-003942"
+        },
+        "year_3": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-01-29",
+          "accession": "0001628280-26-003942"
+        },
+        "year_4": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-01-29",
+          "accession": "0001628280-26-003942"
+        },
+        "year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-01-29",
+          "accession": "0001628280-26-003942"
+        },
+        "after_year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-01-29",
+          "accession": "0001628280-26-003942"
+        }
+      },
+      "total_known_usd": 59000000000,
+      "buckets_reported": 6,
+      "shock_scenario": {
+        "shock_bps": 200.0,
+        "extra_annual_interest_on_year1_2_usd": 55000000,
+        "label": "Sensitivity scenario, not a forecast. Assumes full refinancing at +shock, no repayment/hedging."
+      }
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce",
+      "cik": 1108524,
+      "maturities_usd": {
+        "year_1": 4000000000,
+        "year_2": 0,
+        "year_3": 4500000000,
+        "year_4": 0,
+        "year_5": 0,
+        "after_year_5": 6000000000
+      },
+      "sources": {
+        "year_1": {
+          "form": "10-K",
+          "period_end": "2026-01-31",
+          "filed": "2026-03-02",
+          "accession": "0001108524-26-000060"
+        },
+        "year_2": {
+          "form": "10-K",
+          "period_end": "2026-01-31",
+          "filed": "2026-03-02",
+          "accession": "0001108524-26-000060"
+        },
+        "year_3": {
+          "form": "10-K",
+          "period_end": "2026-01-31",
+          "filed": "2026-03-02",
+          "accession": "0001108524-26-000060"
+        },
+        "year_4": {
+          "form": "10-K",
+          "period_end": "2026-01-31",
+          "filed": "2026-03-02",
+          "accession": "0001108524-26-000060"
+        },
+        "year_5": {
+          "form": "10-K",
+          "period_end": "2026-01-31",
+          "filed": "2026-03-02",
+          "accession": "0001108524-26-000060"
+        },
+        "after_year_5": {
+          "form": "10-K",
+          "period_end": "2026-01-31",
+          "filed": "2026-03-02",
+          "accession": "0001108524-26-000060"
+        }
+      },
+      "total_known_usd": 14500000000,
+      "buckets_reported": 6,
+      "shock_scenario": {
+        "shock_bps": 200.0,
+        "extra_annual_interest_on_year1_2_usd": 80000000,
+        "label": "Sensitivity scenario, not a forecast. Assumes full refinancing at +shock, no repayment/hedging."
+      }
+    },
+    {
+      "ticker": "XOM",
+      "name": "Exxon Mobil",
+      "cik": 34088,
+      "maturities_usd": {
+        "year_1": null,
+        "year_2": 2500000000,
+        "year_3": 1700000000,
+        "year_4": 1700000000,
+        "year_5": 5300000000,
+        "after_year_5": null
+      },
+      "sources": {
+        "year_2": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-18",
+          "accession": "0000034088-26-000045"
+        },
+        "year_3": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-18",
+          "accession": "0000034088-26-000045"
+        },
+        "year_4": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-18",
+          "accession": "0000034088-26-000045"
+        },
+        "year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-18",
+          "accession": "0000034088-26-000045"
+        }
+      },
+      "total_known_usd": 11200000000,
+      "buckets_reported": 4,
+      "shock_scenario": {
+        "shock_bps": 200.0,
+        "extra_annual_interest_on_year1_2_usd": 50000000,
+        "label": "Sensitivity scenario, not a forecast. Assumes full refinancing at +shock, no repayment/hedging."
+      }
+    },
+    {
+      "ticker": "CVX",
+      "name": "Chevron",
+      "cik": 93410,
+      "maturities_usd": {
+        "year_1": 2345000000,
+        "year_2": 5723000000,
+        "year_3": 4752000000,
+        "year_4": 1567000000,
+        "year_5": 5350000000,
+        "after_year_5": 11185000000
+      },
+      "sources": {
+        "year_1": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-24",
+          "accession": "0000093410-26-000078"
+        },
+        "year_2": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-24",
+          "accession": "0000093410-26-000078"
+        },
+        "year_3": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-24",
+          "accession": "0000093410-26-000078"
+        },
+        "year_4": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-24",
+          "accession": "0000093410-26-000078"
+        },
+        "year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-24",
+          "accession": "0000093410-26-000078"
+        },
+        "after_year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-24",
+          "accession": "0000093410-26-000078"
+        }
+      },
+      "total_known_usd": 30922000000,
+      "buckets_reported": 6,
+      "shock_scenario": {
+        "shock_bps": 200.0,
+        "extra_annual_interest_on_year1_2_usd": 161360000,
+        "label": "Sensitivity scenario, not a forecast. Assumes full refinancing at +shock, no repayment/hedging."
+      }
+    },
+    {
+      "ticker": "JNJ",
+      "name": "Johnson & Johnson",
+      "cik": 200406,
+      "maturities_usd": {
+        "year_1": 2000000000,
+        "year_2": 3216000000,
+        "year_3": 3128000000,
+        "year_4": 2153000000,
+        "year_5": 2689000000,
+        "after_year_5": 28252000000
+      },
+      "sources": {
+        "year_1": {
+          "form": "10-K",
+          "period_end": "2025-12-28",
+          "filed": "2026-02-11",
+          "accession": "0000200406-26-000016"
+        },
+        "year_2": {
+          "form": "10-K",
+          "period_end": "2025-12-28",
+          "filed": "2026-02-11",
+          "accession": "0000200406-26-000016"
+        },
+        "year_3": {
+          "form": "10-K",
+          "period_end": "2025-12-28",
+          "filed": "2026-02-11",
+          "accession": "0000200406-26-000016"
+        },
+        "year_4": {
+          "form": "10-K",
+          "period_end": "2025-12-28",
+          "filed": "2026-02-11",
+          "accession": "0000200406-26-000016"
+        },
+        "year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-28",
+          "filed": "2026-02-11",
+          "accession": "0000200406-26-000016"
+        },
+        "after_year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-28",
+          "filed": "2026-02-11",
+          "accession": "0000200406-26-000016"
+        }
+      },
+      "total_known_usd": 41438000000,
+      "buckets_reported": 6,
+      "shock_scenario": {
+        "shock_bps": 200.0,
+        "extra_annual_interest_on_year1_2_usd": 104320000,
+        "label": "Sensitivity scenario, not a forecast. Assumes full refinancing at +shock, no repayment/hedging."
+      }
+    },
+    {
+      "ticker": "PG",
+      "name": "Procter & Gamble",
+      "cik": 80424,
+      "maturities_usd": {
+        "year_1": 6457000000,
+        "year_2": 2123000000,
+        "year_3": 1993000000,
+        "year_4": 3939000000,
+        "year_5": 2275000000,
+        "after_year_5": null
+      },
+      "sources": {
+        "year_1": {
+          "form": "10-K",
+          "period_end": "2026-06-30",
+          "filed": "2026-08-04",
+          "accession": "0000080424-26-000103"
+        },
+        "year_2": {
+          "form": "10-K",
+          "period_end": "2026-06-30",
+          "filed": "2026-08-04",
+          "accession": "0000080424-26-000103"
+        },
+        "year_3": {
+          "form": "10-K",
+          "period_end": "2026-06-30",
+          "filed": "2026-08-04",
+          "accession": "0000080424-26-000103"
+        },
+        "year_4": {
+          "form": "10-K",
+          "period_end": "2026-06-30",
+          "filed": "2026-08-04",
+          "accession": "0000080424-26-000103"
+        },
+        "year_5": {
+          "form": "10-K",
+          "period_end": "2026-06-30",
+          "filed": "2026-08-04",
+          "accession": "0000080424-26-000103"
+        }
+      },
+      "total_known_usd": 16787000000,
+      "buckets_reported": 5,
+      "shock_scenario": {
+        "shock_bps": 200.0,
+        "extra_annual_interest_on_year1_2_usd": 171600000,
+        "label": "Sensitivity scenario, not a forecast. Assumes full refinancing at +shock, no repayment/hedging."
+      }
+    },
+    {
+      "ticker": "KO",
+      "name": "Coca-Cola",
+      "cik": 21344,
+      "maturities_usd": {
+        "year_1": 1822000000,
+        "year_2": 4817000000,
+        "year_3": 2923000000,
+        "year_4": 2955000000,
+        "year_5": 3411000000,
+        "after_year_5": null
+      },
+      "sources": {
+        "year_1": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-20",
+          "accession": "0001628280-26-010047"
+        },
+        "year_2": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-20",
+          "accession": "0001628280-26-010047"
+        },
+        "year_3": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-20",
+          "accession": "0001628280-26-010047"
+        },
+        "year_4": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-20",
+          "accession": "0001628280-26-010047"
+        },
+        "year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-20",
+          "accession": "0001628280-26-010047"
+        }
+      },
+      "total_known_usd": 15928000000,
+      "buckets_reported": 5,
+      "shock_scenario": {
+        "shock_bps": 200.0,
+        "extra_annual_interest_on_year1_2_usd": 132780000,
+        "label": "Sensitivity scenario, not a forecast. Assumes full refinancing at +shock, no repayment/hedging."
+      }
+    },
+    {
+      "ticker": "UNH",
+      "name": "UnitedHealth",
+      "cik": 731766,
+      "maturities_usd": {
+        "year_1": 6082000000,
+        "year_2": 3530000000,
+        "year_3": 3605000000,
+        "year_4": 3655000000,
+        "year_5": 3855000000,
+        "after_year_5": 58657000000
+      },
+      "sources": {
+        "year_1": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-03-02",
+          "accession": "0000731766-26-000062"
+        },
+        "year_2": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-03-02",
+          "accession": "0000731766-26-000062"
+        },
+        "year_3": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-03-02",
+          "accession": "0000731766-26-000062"
+        },
+        "year_4": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-03-02",
+          "accession": "0000731766-26-000062"
+        },
+        "year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-03-02",
+          "accession": "0000731766-26-000062"
+        },
+        "after_year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-03-02",
+          "accession": "0000731766-26-000062"
+        }
+      },
+      "total_known_usd": 79384000000,
+      "buckets_reported": 6,
+      "shock_scenario": {
+        "shock_bps": 200.0,
+        "extra_annual_interest_on_year1_2_usd": 192240000,
+        "label": "Sensitivity scenario, not a forecast. Assumes full refinancing at +shock, no repayment/hedging."
+      }
+    },
+    {
+      "ticker": "MCD",
+      "name": "McDonald's",
+      "cik": 63908,
+      "maturities_usd": {
+        "year_1": 0,
+        "year_2": 3201000000,
+        "year_3": 5166000000,
+        "year_4": 3637000000,
+        "year_5": 3011000000,
+        "after_year_5": 25130000000
+      },
+      "sources": {
+        "year_1": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-24",
+          "accession": "0000063908-26-000035"
+        },
+        "year_2": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-24",
+          "accession": "0000063908-26-000035"
+        },
+        "year_3": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-24",
+          "accession": "0000063908-26-000035"
+        },
+        "year_4": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-24",
+          "accession": "0000063908-26-000035"
+        },
+        "year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-24",
+          "accession": "0000063908-26-000035"
+        },
+        "after_year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-24",
+          "accession": "0000063908-26-000035"
+        }
+      },
+      "total_known_usd": 40145000000,
+      "buckets_reported": 6,
+      "shock_scenario": {
+        "shock_bps": 200.0,
+        "extra_annual_interest_on_year1_2_usd": 64020000,
+        "label": "Sensitivity scenario, not a forecast. Assumes full refinancing at +shock, no repayment/hedging."
+      }
+    },
+    {
+      "ticker": "ABBV",
+      "name": "AbbVie",
+      "cik": 1551152,
+      "maturities_usd": {
+        "year_1": 6000000000,
+        "year_2": 5130000000,
+        "year_3": 4466000000,
+        "year_4": 8645000000,
+        "year_5": 1000000000,
+        "after_year_5": 39262000000
+      },
+      "sources": {
+        "year_1": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-20",
+          "accession": "0001551152-26-000008"
+        },
+        "year_2": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-20",
+          "accession": "0001551152-26-000008"
+        },
+        "year_3": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-20",
+          "accession": "0001551152-26-000008"
+        },
+        "year_4": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-20",
+          "accession": "0001551152-26-000008"
+        },
+        "year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-20",
+          "accession": "0001551152-26-000008"
+        },
+        "after_year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-20",
+          "accession": "0001551152-26-000008"
+        }
+      },
+      "total_known_usd": 64503000000,
+      "buckets_reported": 6,
+      "shock_scenario": {
+        "shock_bps": 200.0,
+        "extra_annual_interest_on_year1_2_usd": 222600000,
+        "label": "Sensitivity scenario, not a forecast. Assumes full refinancing at +shock, no repayment/hedging."
+      }
+    },
+    {
+      "ticker": "HD",
+      "name": "Home Depot",
+      "cik": 354950,
+      "maturities_usd": {
+        "year_1": 4684000000,
+        "year_2": 3625000000,
+        "year_3": 3115000000,
+        "year_4": 3852000000,
+        "year_5": 2072000000,
+        "after_year_5": 32049000000
+      },
+      "sources": {
+        "year_1": {
+          "form": "10-K",
+          "period_end": "2026-02-01",
+          "filed": "2026-03-18",
+          "accession": "0001628280-26-019436"
+        },
+        "year_2": {
+          "form": "10-K",
+          "period_end": "2026-02-01",
+          "filed": "2026-03-18",
+          "accession": "0001628280-26-019436"
+        },
+        "year_3": {
+          "form": "10-K",
+          "period_end": "2026-02-01",
+          "filed": "2026-03-18",
+          "accession": "0001628280-26-019436"
+        },
+        "year_4": {
+          "form": "10-K",
+          "period_end": "2026-02-01",
+          "filed": "2026-03-18",
+          "accession": "0001628280-26-019436"
+        },
+        "year_5": {
+          "form": "10-K",
+          "period_end": "2026-02-01",
+          "filed": "2026-03-18",
+          "accession": "0001628280-26-019436"
+        },
+        "after_year_5": {
+          "form": "10-K",
+          "period_end": "2026-02-01",
+          "filed": "2026-03-18",
+          "accession": "0001628280-26-019436"
+        }
+      },
+      "total_known_usd": 49397000000,
+      "buckets_reported": 6,
+      "shock_scenario": {
+        "shock_bps": 200.0,
+        "extra_annual_interest_on_year1_2_usd": 166180000,
+        "label": "Sensitivity scenario, not a forecast. Assumes full refinancing at +shock, no repayment/hedging."
+      }
+    },
+    {
+      "ticker": "LOW",
+      "name": "Lowe's",
+      "cik": 60667,
+      "maturities_usd": {
+        "year_1": 2350000000,
+        "year_2": 3018000000,
+        "year_3": 5005000000,
+        "year_4": 1811000000,
+        "year_5": 2500000000,
+        "after_year_5": 25135000000
+      },
+      "sources": {
+        "year_1": {
+          "form": "10-K",
+          "period_end": "2026-01-30",
+          "filed": "2026-03-23",
+          "accession": "0000060667-26-000029"
+        },
+        "year_2": {
+          "form": "10-K",
+          "period_end": "2026-01-30",
+          "filed": "2026-03-23",
+          "accession": "0000060667-26-000029"
+        },
+        "year_3": {
+          "form": "10-K",
+          "period_end": "2026-01-30",
+          "filed": "2026-03-23",
+          "accession": "0000060667-26-000029"
+        },
+        "year_4": {
+          "form": "10-K",
+          "period_end": "2026-01-30",
+          "filed": "2026-03-23",
+          "accession": "0000060667-26-000029"
+        },
+        "year_5": {
+          "form": "10-K",
+          "period_end": "2026-01-30",
+          "filed": "2026-03-23",
+          "accession": "0000060667-26-000029"
+        },
+        "after_year_5": {
+          "form": "10-K",
+          "period_end": "2026-01-30",
+          "filed": "2026-03-23",
+          "accession": "0000060667-26-000029"
+        }
+      },
+      "total_known_usd": 39819000000,
+      "buckets_reported": 6,
+      "shock_scenario": {
+        "shock_bps": 200.0,
+        "extra_annual_interest_on_year1_2_usd": 107360000,
+        "label": "Sensitivity scenario, not a forecast. Assumes full refinancing at +shock, no repayment/hedging."
+      }
+    },
+    {
+      "ticker": "CVS",
+      "name": "CVS Health",
+      "cik": 64803,
+      "maturities_usd": {
+        "year_1": 4007000000,
+        "year_2": 3379000000,
+        "year_3": 5008000000,
+        "year_4": 3758000000,
+        "year_5": 4258000000,
+        "after_year_5": 43299000000
+      },
+      "sources": {
+        "year_1": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-10",
+          "accession": "0000064803-26-000010"
+        },
+        "year_2": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-10",
+          "accession": "0000064803-26-000010"
+        },
+        "year_3": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-10",
+          "accession": "0000064803-26-000010"
+        },
+        "year_4": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-10",
+          "accession": "0000064803-26-000010"
+        },
+        "year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-10",
+          "accession": "0000064803-26-000010"
+        },
+        "after_year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-10",
+          "accession": "0000064803-26-000010"
+        }
+      },
+      "total_known_usd": 63709000000,
+      "buckets_reported": 6,
+      "shock_scenario": {
+        "shock_bps": 200.0,
+        "extra_annual_interest_on_year1_2_usd": 147720000,
+        "label": "Sensitivity scenario, not a forecast. Assumes full refinancing at +shock, no repayment/hedging."
+      }
+    },
+    {
+      "ticker": "T",
+      "name": "AT&T",
+      "cik": 732717,
+      "maturities_usd": {
+        "year_1": 8652000000,
+        "year_2": 8953000000,
+        "year_3": 6905000000,
+        "year_4": 6918000000,
+        "year_5": 7020000000,
+        "after_year_5": 106216000000
+      },
+      "sources": {
+        "year_1": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-09",
+          "accession": "0000732717-26-000120"
+        },
+        "year_2": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-09",
+          "accession": "0000732717-26-000120"
+        },
+        "year_3": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-09",
+          "accession": "0000732717-26-000120"
+        },
+        "year_4": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-09",
+          "accession": "0000732717-26-000120"
+        },
+        "year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-09",
+          "accession": "0000732717-26-000120"
+        },
+        "after_year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-09",
+          "accession": "0000732717-26-000120"
+        }
+      },
+      "total_known_usd": 144664000000,
+      "buckets_reported": 6,
+      "shock_scenario": {
+        "shock_bps": 200.0,
+        "extra_annual_interest_on_year1_2_usd": 352100000,
+        "label": "Sensitivity scenario, not a forecast. Assumes full refinancing at +shock, no repayment/hedging."
+      }
+    },
+    {
+      "ticker": "VZ",
+      "name": "Verizon",
+      "cik": 732712,
+      "maturities_usd": {
+        "year_1": 17267000000,
+        "year_2": 9569000000,
+        "year_3": 13032000000,
+        "year_4": 8115000000,
+        "year_5": 11081000000,
+        "after_year_5": 96753000000
+      },
+      "sources": {
+        "year_1": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-17",
+          "accession": "0000732712-26-000007"
+        },
+        "year_2": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-17",
+          "accession": "0000732712-26-000007"
+        },
+        "year_3": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-17",
+          "accession": "0000732712-26-000007"
+        },
+        "year_4": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-17",
+          "accession": "0000732712-26-000007"
+        },
+        "year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-17",
+          "accession": "0000732712-26-000007"
+        },
+        "after_year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-17",
+          "accession": "0000732712-26-000007"
+        }
+      },
+      "total_known_usd": 155817000000,
+      "buckets_reported": 6,
+      "shock_scenario": {
+        "shock_bps": 200.0,
+        "extra_annual_interest_on_year1_2_usd": 536720000,
+        "label": "Sensitivity scenario, not a forecast. Assumes full refinancing at +shock, no repayment/hedging."
+      }
+    },
+    {
+      "ticker": "CMCSA",
+      "name": "Comcast",
+      "cik": 1166691,
+      "maturities_usd": {
+        "year_1": 5800000000,
+        "year_2": 4900000000,
+        "year_3": 5600000000,
+        "year_4": 4700000000,
+        "year_5": 4800000000,
+        "after_year_5": 77700000000
+      },
+      "sources": {
+        "year_1": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-03",
+          "accession": "0001628280-26-004994"
+        },
+        "year_2": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-03",
+          "accession": "0001628280-26-004994"
+        },
+        "year_3": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-03",
+          "accession": "0001628280-26-004994"
+        },
+        "year_4": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-03",
+          "accession": "0001628280-26-004994"
+        },
+        "year_5": {
+          "form": "10-K",
+          "period_end": "2025-12-31",
+          "filed": "2026-02-03",
+          "accession": "0001628280-26-004994"
+        },
+        "after_year_5": {
+          "form": "10-K",
+          "period_end": "2024-12-31",
+          "filed": "2025-01-31",
+          "accession": "0001166691-25-000011"
+        }
+      },
+      "total_known_usd": 103500000000,
+      "buckets_reported": 6,
+      "shock_scenario": {
+        "shock_bps": 200.0,
+        "extra_annual_interest_on_year1_2_usd": 214000000,
+        "label": "Sensitivity scenario, not a forecast. Assumes full refinancing at +shock, no repayment/hedging."
+      }
+    },
+    {
+      "ticker": "DIS",
+      "name": "Disney",
+      "cik": 1744489,
+      "maturities_usd": {
+        "year_1": 7399000000,
+        "year_2": 1775000000,
+        "year_3": 4067000000,
+        "year_4": 1486000000,
+        "year_5": 4258000000,
+        "after_year_5": 25124000000
+      },
+      "sources": {
+        "year_1": {
+          "form": "10-K",
+          "period_end": "2026-10-03",
+          "filed": "2026-11-17",
+          "accession": "0001744489-26-000066"
+        },
+        "year_2": {
+          "form": "10-K",
+          "period_end": "2026-10-03",
+          "filed": "2026-11-17",
+          "accession": "0001744489-26-000066"
+        },
+        "year_3": {
+          "form": "10-K",
+          "period_end": "2026-10-03",
+          "filed": "2026-11-17",
+          "accession": "0001744489-26-000066"
+        },
+        "year_4": {
+          "form": "10-K",
+          "period_end": "2026-10-03",
+          "filed": "2026-11-17",
+          "accession": "0001744489-26-000066"
+        },
+        "year_5": {
+          "form": "10-K",
+          "period_end": "2026-10-03",
+          "filed": "2026-11-17",
+          "accession": "0001744489-26-000066"
+        },
+        "after_year_5": {
+          "form": "10-K",
+          "period_end": "2026-10-03",
+          "filed": "2026-11-17",
+          "accession": "0001744489-26-000066"
+        }
+      },
+      "total_known_usd": 44109000000,
+      "buckets_reported": 6,
+      "shock_scenario": {
+        "shock_bps": 200.0,
+        "extra_annual_interest_on_year1_2_usd": 183480000,
+        "label": "Sensitivity scenario, not a forecast. Assumes full refinancing at +shock, no repayment/hedging."
+      }
+    }
+  ],
+  "aggregate_maturities_usd": {
+    "year_1": 97252000000,
+    "year_2": 94939000000,
+    "year_3": 94565000000,
+    "year_4": 77000000000,
+    "year_5": 92122000000,
+    "after_year_5": 829255000000
+  },
+  "aggregate_total_known_usd": 1285133000000
+}

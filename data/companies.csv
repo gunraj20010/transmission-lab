@@ -1,0 +1,110 @@
+ticker,name,cik,sector
+AAPL,Apple Inc.,320193,Technology
+MSFT,Microsoft Corp,789019,Technology
+NVDA,Nvidia Corp,1045810,Technology
+AVGO,Broadcom Inc.,1730168,Technology
+AMD,Advanced Micro Devices Inc,2488,Technology
+INTC,Intel Corp,50863,Technology
+QCOM,Qualcomm Inc/De,804328,Technology
+TXN,Texas Instruments Inc,97476,Technology
+CSCO,"Cisco Systems, Inc.",858877,Technology
+ACN,Accenture Plc,1467373,Technology
+CRM,"Salesforce, Inc.",1108524,Technology
+ORCL,Oracle Corp,1341439,Technology
+IBM,International Business Machines Corp,51143,Technology
+NOW,"Servicenow, Inc.",1373715,Technology
+INTU,Intuit Inc.,896878,Technology
+AMAT,Applied Materials Inc /De,6951,Technology
+LRCX,Lam Research Corp,707549,Technology
+KLAC,Kla Corp,319201,Technology
+ADI,Analog Devices Inc,6281,Technology
+MU,Micron Technology Inc,723125,Technology
+GOOGL,Alphabet Inc.,1652044,Communication
+META,"Meta Platforms, Inc.",1326801,Communication
+NFLX,Netflix Inc,1065280,Communication
+T,At&T Inc.,732717,Communication
+VZ,Verizon Communications Inc,732712,Communication
+CMCSA,Comcast Corp,1166691,Communication
+DIS,Walt Disney Co,1744489,Communication
+AMZN,Amazon Com Inc,1018724,Consumer
+WMT,Walmart Inc.,104169,Consumer
+COST,Costco Wholesale Corp /New,909832,Consumer
+HD,"Home Depot, Inc.",354950,Consumer
+LOW,Lowes Companies Inc,60667,Consumer
+TGT,Target Corp,27419,Consumer
+NKE,"Nike, Inc.",320187,Consumer
+SBUX,Starbucks Corp,829224,Consumer
+MCD,Mcdonalds Corp,63908,Consumer
+PEP,Pepsico Inc,77476,Consumer
+KO,Coca Cola Co,21344,Consumer
+PG,Procter & Gamble Co,80424,Consumer
+PM,Philip Morris International Inc.,1413329,Consumer
+MO,"Altria Group, Inc.",764180,Consumer
+CL,Colgate Palmolive Co,21665,Consumer
+EL,Estee Lauder Companies Inc,1001250,Consumer
+UNH,Unitedhealth Group Inc,731766,Health
+JNJ,Johnson & Johnson,200406,Health
+LLY,Eli Lilly & Co,59478,Health
+ABBV,Abbvie Inc.,1551152,Health
+MRK,"Merck & Co., Inc.",310158,Health
+PFE,Pfizer Inc,78003,Health
+BMY,Bristol Myers Squibb Co,14272,Health
+GILD,"Gilead Sciences, Inc.",882095,Health
+AMGN,Amgen Inc,318154,Health
+MDT,Medtronic Plc,1613103,Health
+SYK,Stryker Corp,310764,Health
+ISRG,Intuitive Surgical Inc,1035267,Health
+CVS,Cvs Health Corp,64803,Health
+XOM,Exxonmobil Holdings Corp,2115436,Energy
+CVX,Chevron Corp,93410,Energy
+COP,Conocophillips,1163165,Energy
+SLB,Slb Limited/Nv,87347,Energy
+EOG,Eog Resources Inc,821189,Energy
+MPC,Marathon Petroleum Corp,1510295,Energy
+PSX,Phillips 66,1534701,Energy
+VLO,Valero Energy Corp/Tx,1035002,Energy
+OXY,Occidental Petroleum Corp /De/,797468,Energy
+GE,General Electric Co,40545,Industrials
+CAT,Caterpillar Inc,18230,Industrials
+BA,Boeing Co,12927,Industrials
+MMM,3M Co,66740,Industrials
+HON,Honeywell International Inc,773840,Industrials
+UNP,Union Pacific Corp,100885,Industrials
+UPS,United Parcel Service Inc,1090727,Industrials
+FDX,Fedex Corp,1048911,Industrials
+DE,Deere & Co,315189,Industrials
+LMT,Lockheed Martin Corp,936468,Industrials
+RTX,Rtx Corp,101829,Industrials
+NOC,Northrop Grumman Corp /De/,1133421,Industrials
+GD,General Dynamics Corp,40533,Industrials
+EMR,Emerson Electric Co,32604,Industrials
+ETN,Eaton Corp Plc,1551182,Industrials
+ITW,Illinois Tool Works Inc,49826,Industrials
+APD,"Air Products & Chemicals, Inc.",2969,Materials
+SHW,Sherwin Williams Co,89800,Materials
+FCX,Freeport-Mcmoran Inc,831259,Materials
+NEM,Newmont Corp /De/,1164727,Materials
+LIN,Linde Plc,1707925,Materials
+DUK,Duke Energy Corp,1326160,Utilities
+SO,Southern Co,92122,Utilities
+NEE,Nextera Energy Inc,753308,Utilities
+EXC,Exelon Corp,1109357,Utilities
+AEP,American Electric Power Co Inc,4904,Utilities
+D,"Dominion Energy, Inc",715957,Utilities
+PCG,Pg&E Corp,1004980,Utilities
+SRE,Sempra,1032208,Utilities
+XEL,Xcel Energy Inc,72903,Utilities
+WEC,"Wec Energy Group, Inc.",783325,Utilities
+ES,Eversource Energy,72741,Utilities
+ETR,Entergy Corp /De/,65984,Utilities
+FE,Firstenergy Corp,1031296,Utilities
+PEG,Public Service Enterprise Group Inc,788784,Utilities
+ED,Consolidated Edison Inc,1047862,Utilities
+BKNG,Booking Holdings Inc.,1075531,Travel
+MAR,Marriott International Inc /Md/,1048286,Travel
+HLT,Hilton Worldwide Holdings Inc.,1585689,Travel
+DAL,"Delta Air Lines, Inc.",27904,Travel
+UAL,"United Airlines Holdings, Inc.",100517,Travel
+TSLA,"Tesla, Inc.",1318605,Auto
+GM,General Motors Co,1467858,Auto
+F,Ford Motor Co,37996,Auto
